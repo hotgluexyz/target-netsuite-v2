@@ -4,8 +4,8 @@ import os
 from datetime import datetime
 from pathlib import PurePath
 from pendulum import parse
-from singer_sdk import typing as th
-from target_hotglue.target import TargetHotglue
+from hotglue_singer_sdk import typing as th
+from hotglue_singer_sdk.target_sdk.target import TargetHotglue
 from target_netsuite_v2.sink.vendor_sink import VendorSink
 from target_netsuite_v2.sink.vendor_credit_sink import VendorCreditSink
 from target_netsuite_v2.sink.account_sink import AccountSink
