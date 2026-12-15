@@ -3,10 +3,10 @@ import json
 import hashlib
 
 from datetime import datetime
-from singer_sdk.plugin_base import PluginBase
-from singer_sdk.sinks import BatchSink
-from target_hotglue.client import HotglueBaseSink
-from target_hotglue.common import HGJSONEncoder
+from hotglue_singer_sdk.plugin_base import PluginBase
+from hotglue_singer_sdk.sinks import BatchSink
+from hotglue_singer_sdk.target_sdk.client import HotglueBaseSink
+from hotglue_singer_sdk.target_sdk.common import HGJSONEncoder
 from typing import Dict, List, Optional
 from target_netsuite_v2.suite_talk_client import SuiteTalkRestClient
 from target_netsuite_v2.mapper.base_mapper import extract_addresses_from_record, InvalidInputError, InvalidDateError, DATE_REGEX

@@ -5,7 +5,7 @@ from collections import defaultdict
 
 from oauthlib import oauth1
 from requests_oauthlib import OAuth1
-from target_hotglue.common import HGJSONEncoder
+from hotglue_singer_sdk.target_sdk.common import HGJSONEncoder
 
 class SuiteTalkRestClient:
     ref_select_clauses = {
